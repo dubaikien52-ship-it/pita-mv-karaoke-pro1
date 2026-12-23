@@ -1,0 +1,6 @@
+{
+  "appId": "com.pita.mvkpro.app",
+  "appName": "PITA MV KARAOKE PRO",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
