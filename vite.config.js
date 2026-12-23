@@ -4,7 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 // GitHub Pages publishes this repository under /pita-mv-karaoke-pro/.
 // Capacitor and local preview use relative asset paths.
-const base = process.env.GITHUB_PAGES === 'true' ? '/pita-mv-karaoke-pro/' : './'
+const base = process.env.GITHUB_PAGES === 'true' ? '/pita-mv-karaoke-pro1/' : './'
 
 export default defineConfig({
   base,
